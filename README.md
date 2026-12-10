@@ -36,6 +36,7 @@ Apaixonado em explorar ferramentas novas.
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
@@ -69,7 +70,7 @@ export default function CarvalhoDev() {
     role: "Full stack em formação",
     stack: [
       "Arch Linux", "Linux", "HTML", "CSS", "Java", "Node.js",
-      "Next.js", "React", "PostgreSQL", "SQL Server", "C", "C++",
+      "Next.js", "React", "Tailwind CSS", "PostgreSQL", "SQL Server", "C", "C++",
       "Docker", "Android Studio", "Arduino", "Blender",
       "Obsidian", "Roblox", "Cursor", "VS Code", "Git", "GitHub",
     ],
