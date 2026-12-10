@@ -25,6 +25,7 @@ Apaixonado em explorar ferramentas novas.
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
 ### Ferramentas
@@ -67,7 +68,7 @@ export default function CarvalhoDev() {
       "Arch Linux", "Linux", "HTML", "CSS", "Java", "Node.js",
       "Next.js", "React", "PostgreSQL", "SQL Server", "C", "C++",
       "Docker", "Android Studio", "Arduino", "Blender",
-      "Obsidian", "Roblox", "Cursor", "Git", "GitHub",
+      "Obsidian", "Roblox", "Cursor", "VS Code", "Git", "GitHub",
     ],
     learning: true,
   };
