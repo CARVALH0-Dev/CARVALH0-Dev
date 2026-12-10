@@ -11,11 +11,14 @@ Apaixonado em explorar ferramentas novas.
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,java,nodejs,nextjs,react,postgresql,c,cpp,git,github&perline=5" alt="Tecnologias" />
+    <img src="https://skillicons.dev/icons?i=arch,linux,html,css,java,nodejs,nextjs,react,postgresql,c,cpp,docker,androidstudio,arduino,blender,obsidian,robloxstudio,git,github&perline=6" alt="Tecnologias" />
   </a>
 </p>
 
-**Também no radar:** SQL Server
+<p>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</p>
 
 ---
 
@@ -38,8 +41,10 @@ export default function CarvalhoDev() {
     alias: "CARVALHO_DEV",
     role: "Full stack em formação",
     stack: [
-      "Linux", "Java", "Node.js", "Next.js", "React",
-      "PostgreSQL", "SQL Server", "C", "C++",
+      "Arch Linux", "Linux", "HTML", "CSS", "Java", "Node.js",
+      "Next.js", "React", "PostgreSQL", "SQL Server", "C", "C++",
+      "Docker", "Android Studio", "Arduino", "Blender",
+      "Obsidian", "Roblox", "Cursor", "Git", "GitHub",
     ],
     learning: true,
   };
