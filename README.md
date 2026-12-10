@@ -33,17 +33,25 @@ O portfólio começou antes dos projetos — agora só falta encher essa página
 
 ---
 
-```js
-class CarvalhoDev {
-  constructor() {
-    this.name = "Lucas Carvalho Cerqueira";
-    this.alias = "CARVALHO_DEV";
-    this.role = "Full stack em formação";
-    this.stack = [
+```jsx
+export default function CarvalhoDev() {
+  const me = {
+    name: "Lucas Carvalho Cerqueira",
+    alias: "CARVALHO_DEV",
+    role: "Full stack em formação",
+    stack: [
       "Linux", "Java", "Node.js", "Next.js", "React",
-      "PostgreSQL", "SQL Server", "C", "C++"
-    ];
-    this.learning = true;
-  }
+      "PostgreSQL", "SQL Server", "C", "C++",
+    ],
+    learning: true,
+  };
+
+  return (
+    <profile>
+      <h1>{me.name}</h1>
+      <p>{me.alias} · {me.role}</p>
+      <ul>{me.stack.map((tech) => <li key={tech}>{tech}</li>)}</ul>
+    </profile>
+  );
 }
 ```
