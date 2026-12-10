@@ -53,6 +53,7 @@ Apaixonado em explorar ferramentas novas.
 Aberto a colaboração, ideias e trocas sobre código.
 
 [![GitHub](https://img.shields.io/badge/GitHub-CARVALH0--Dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CARVALH0-Dev)
+[![Instagram](https://img.shields.io/badge/Instagram-carvalhoodev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/carvalhoodev/)
 
 ---
 
