@@ -1,9 +1,9 @@
 # Olá, eu sou o Lucas Carvalho Cerqueira! 👋
 
 ### 💻 CARVALHO_DEV · Full stack em formação
+### Estudante Desenvolvimento de Sistemas | SENAI BAHIA 3° Semestre 
 
-Apaixonado por construir soluções e explorar ferramentas novas.  
-Aqui é onde eu indexo meus projetos e mostro o que estou aprendendo.
+Apaixonado em explorar ferramentas novas. 
 
 ---
 
@@ -27,9 +27,7 @@ Aberto a colaboração, ideias e trocas sobre código.
 
 ---
 
-## 🧬 Fun fact
-
-O portfólio começou antes dos projetos — agora só falta encher essa página. 😄
+## O portfólio começou antes dos projetos — agora só falta encher essa página. 😄
 
 ---
 
